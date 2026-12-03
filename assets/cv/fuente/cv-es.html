@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CV · Alejandro Pastor</title>
+<style>
+  @page{size:A4;margin:0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:9.1pt/1.36 "Segoe UI","Open Sans",Arial,sans-serif;color:#1f2430;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{width:210mm;height:297mm;padding:10mm 13mm 8mm;overflow:hidden}
+  :root{--a:#1e3a8a;--m:#5b6272;--line:#d5dae3}
+  header{display:flex;gap:16px;align-items:center;padding-bottom:9px;border-bottom:2.2px solid var(--a)}
+  header img{width:23mm;height:23mm;border-radius:50%;object-fit:cover;flex-shrink:0}
+  h1{font-family:"Segoe UI",Arial,sans-serif;font-size:22pt;letter-spacing:.03em;line-height:1;font-weight:700;color:#111827}
+  .role{font-size:11.2pt;color:var(--a);font-weight:600;margin:4px 0 5px}
+  .contact{font-size:8.8pt;color:var(--m);line-height:1.55}
+  .contact b{color:#1f2430;font-weight:600}
+  h2{font-size:10.2pt;letter-spacing:.12em;color:var(--a);font-weight:800;margin:9px 0 4px;padding-bottom:2px;border-bottom:1px solid var(--line)}
+  p.profile{text-align:justify}
+  .job{margin-top:5px}
+  .jh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .jt{font-weight:700;font-size:10pt;color:#111827}
+  .jt span{color:var(--a);font-weight:600}
+  .date{font-size:8.8pt;color:var(--m);white-space:nowrap}
+  .ctx{font-size:8.6pt;color:var(--m);font-style:italic;margin:1px 0 2px}
+  ul{margin-left:13px}
+  li{margin:1.3px 0}
+  li b,p b{font-weight:600;color:#111827}
+  table{border-collapse:collapse;width:100%}
+  td{padding:1.4px 0;vertical-align:top}
+  td:first-child{font-weight:700;width:30mm;color:#111827}
+  .two{display:grid;grid-template-columns:1fr 1.5fr;gap:18px}
+  .small{font-size:9pt;color:#3a4150}
+  .mini{margin:3px 0;font-size:9pt}.mini b{color:#111827}.mini i{color:var(--m)}
+  .mini .jh{align-items:flex-start}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <img src="../../img/foto.jpg" alt="">
+  <div>
+    <h1>ALEJANDRO PASTOR</h1>
+    <div class="role">Desarrollador Full-Stack · React · Next.js · Node.js · TypeScript</div>
+    <div class="contact">
+      Alejandro-benilloba@hotmail.com · +34 683 132 931 · España · Disponible de inmediato · 100 % remoto<br>
+      linkedin.com/in/alejandro-pastor-dev · github.com/jopasma7 · <b>Portfolio y demos:</b> jopasma7.github.io/Portfolio
+    </div>
+  </div>
+</header>
+
+<h2>PERFIL</h2>
+<p class="profile">Ingeniero Informático por la UPV, programando desde 2020. Desarrollo aplicaciones completas por mi cuenta, del diseño de la base de datos a la interfaz y el despliegue, y varias están <b>en uso diario por usuarios reales</b>: un restaurante, personal sanitario de un servicio hospitalario y una comunidad de jugadores. Busco mi primer puesto en un equipo de desarrollo donde aportar desde el primer día y seguir creciendo.</p>
+
+<h2>FORMACIÓN</h2>
+<div class="jh"><div class="jt">Grado en Ingeniería Informática · <span>Universitat Politècnica de València (Campus d'Alcoi)</span></div><div class="date">2026</div></div>
+<div class="small">Especialidad en Tecnologías de la Información · Trabajo Fin de Grado: 9/10</div>
+
+<h2>PROYECTOS DESTACADOS</h2>
+<div class="job">
+  <div class="jh"><div class="jt">Noir · <span>Software de gestión para hostelería (SaaS)</span></div><div class="date">2026 – Actualidad</div></div>
+  <div class="ctx">Proyecto personal · Next.js 16, TypeScript, PostgreSQL, Prisma, NextAuth, Pusher, Playwright, Sentry, Vercel · Demo pública</div>
+  <ul>
+    <li>Plataforma web <b>multi-negocio</b>: TPV, pantalla de cocina <b>en tiempo real</b>, app para camareros, reservas online, carta QR en varios idiomas, inventario con escandallos, caja con arqueo, fichaje del equipo e informes.</li>
+    <li>Facturación según la normativa española (tickets y facturas correlativos, desglose de IVA, facturas rectificativas); permisos por rol comprobados en cada petición y registro de actividad.</li>
+    <li>Calidad de producción: <b>más de 120 pruebas end-to-end</b> con Playwright, integración continua con GitHub Actions y monitorización de errores; asistente de IA que consulta datos y prepara acciones que el usuario confirma.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="jh"><div class="jt">Web y TPV para un restaurante · <span>Trabajo Fin de Grado</span></div><div class="date">2025 – 2026</div></div>
+  <div class="ctx">En uso real por el restaurante · React, Vite, Tailwind, Node.js, Express, PostgreSQL, Prisma, Socket.io, JWT · Vercel, Supabase</div>
+  <ul>
+    <li>Diseñada y desarrollada en solitario: web pública con dominio propio, área de clientes, panel de administración y <b>TPV</b> que el restaurante usa a diario.</li>
+    <li>API REST de 14 módulos (pedidos, reservas, carta, menú del día, reseñas…), <b>pedidos en tiempo real</b> con Socket.io, emails y tareas programadas; seguridad con roles, rate limiting y validación de entradas.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="jh"><div class="jt">Gestión de pacientes · <span>Servicio de Nefrología hospitalario</span></div><div class="date">2025 – Actualidad</div></div>
+  <div class="ctx">En uso real por personal sanitario · React, Node.js, Express, MySQL, JWT, jsPDF, GitHub Actions (primera versión: Electron + Turso)</div>
+  <ul>
+    <li>Aplicación a medida que <b>sustituye el registro en papel</b>: pacientes, accesos vasculares, complicaciones, historial, agenda e informes PDF. Migrada de escritorio a web para usarla desde cualquier equipo.</li>
+  </ul>
+</div>
+
+<h2>OTROS PROYECTOS</h2>
+<div class="mini"><div class="jh"><div><b>Planificador táctico</b> · herramienta para un juego de estrategia online, en uso por ~25 jugadores: motor que reparte y sincroniza cientos de acciones y mapa interactivo en vivo. <i>Python, FastAPI, MongoDB, React, Docker · demo pública</i></div><div class="date">2026 – Actualidad</div></div></div>
+<div class="mini"><div class="jh"><div><b>Pétalo y Memorix</b> · dos aplicaciones de escritorio para Windows publicadas bajo la marca Lottus Company, con instalador, licencias y pagos y actualizaciones automáticas. <i>Electron, Node.js, SQLite, Lemon Squeezy</i></div><div class="date">2023 – Actualidad</div></div></div>
+<div class="mini"><div class="jh"><div><b>Proyectos académicos</b> · bot de Telegram para reservar aulas y plataforma de alquiler vacacional con microservicios. <i>Python, SQL, TypeScript, Express, MongoDB, MySQL</i></div><div class="date">2020 – 2024</div></div></div>
+
+<h2>HABILIDADES TÉCNICAS</h2>
+<table>
+  <tr><td>Lenguajes</td><td>JavaScript, TypeScript, Python, SQL, Java, C#, HTML, CSS</td></tr>
+  <tr><td>Frontend</td><td>React, Next.js, Vite, Tailwind CSS, React Router</td></tr>
+  <tr><td>Backend</td><td>Node.js, Express, Next.js (API), FastAPI, APIs REST, WebSockets (Socket.io, Pusher), JWT, NextAuth</td></tr>
+  <tr><td>Bases de datos</td><td>PostgreSQL, MySQL, SQLite, MongoDB · Prisma ORM</td></tr>
+  <tr><td>Calidad y DevOps</td><td>Git, GitHub Actions, Playwright, Vitest, Docker, Vercel, Render, Supabase, Sentry</td></tr>
+  <tr><td>Otros</td><td>Electron (instaladores, actualizaciones, licencias), integración de APIs de IA, Linux, Scrum</td></tr>
+</table>
+
+<div class="two">
+  <div>
+    <h2>IDIOMAS</h2>
+    <div class="small">Español y valenciano: <b>nativo</b><br>Inglés: <b>B2 (certificado)</b></div>
+  </div>
+  <div>
+    <h2>OTRA EXPERIENCIA</h2>
+    <div class="small"><b>2018 – 2026 ·</b> Hostelería, administración pública, construcción y estaciones de servicio, compaginado con los estudios: atención al público y trabajo bajo presión.</div>
+  </div>
+</div>
+</div>
+</body>
+</html>

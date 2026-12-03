@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CV · Alejandro Pastor</title>
+<style>
+  @page{size:A4;margin:0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:9.1pt/1.36 "Segoe UI","Open Sans",Arial,sans-serif;color:#1f2430;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{width:210mm;height:297mm;padding:10mm 13mm 8mm;overflow:hidden}
+  :root{--a:#1e3a8a;--m:#5b6272;--line:#d5dae3}
+  header{display:flex;gap:16px;align-items:center;padding-bottom:9px;border-bottom:2.2px solid var(--a)}
+  header img{width:23mm;height:23mm;border-radius:50%;object-fit:cover;flex-shrink:0}
+  h1{font-family:"Segoe UI",Arial,sans-serif;font-size:22pt;letter-spacing:.03em;line-height:1;font-weight:700;color:#111827}
+  .role{font-size:11.2pt;color:var(--a);font-weight:600;margin:4px 0 5px}
+  .contact{font-size:8.8pt;color:var(--m);line-height:1.55}
+  .contact b{color:#1f2430;font-weight:600}
+  h2{font-size:10.2pt;letter-spacing:.12em;color:var(--a);font-weight:800;margin:9px 0 4px;padding-bottom:2px;border-bottom:1px solid var(--line)}
+  p.profile{text-align:justify}
+  .job{margin-top:5px}
+  .jh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .jt{font-weight:700;font-size:10pt;color:#111827}
+  .jt span{color:var(--a);font-weight:600}
+  .date{font-size:8.8pt;color:var(--m);white-space:nowrap}
+  .ctx{font-size:8.6pt;color:var(--m);font-style:italic;margin:1px 0 2px}
+  ul{margin-left:13px}
+  li{margin:1.3px 0}
+  li b,p b{font-weight:600;color:#111827}
+  table{border-collapse:collapse;width:100%}
+  td{padding:1.4px 0;vertical-align:top}
+  td:first-child{font-weight:700;width:30mm;color:#111827}
+  .two{display:grid;grid-template-columns:1fr 1.5fr;gap:18px}
+  .small{font-size:9pt;color:#3a4150}
+  .mini{margin:3px 0;font-size:9pt}.mini b{color:#111827}.mini i{color:var(--m)}
+  .mini .jh{align-items:flex-start}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <img src="../../img/foto.jpg" alt="">
+  <div>
+    <h1>ALEJANDRO PASTOR</h1>
+    <div class="role">Full-Stack Developer · React · Next.js · Node.js · TypeScript</div>
+    <div class="contact">
+      Alejandro-benilloba@hotmail.com · +34 683 132 931 · Spain · Available immediately · 100% remote<br>
+      linkedin.com/in/alejandro-pastor-dev · github.com/jopasma7 · <b>Portfolio &amp; demos:</b> jopasma7.github.io/Portfolio
+    </div>
+  </div>
+</header>
+
+<h2>PROFILE</h2>
+<p class="profile">Computer Engineer from the Universitat Politècnica de València, coding since 2020. I build complete applications on my own, from database design to user interface and deployment, and several of them are <b>used daily by real users</b>: a restaurant, clinical staff at a hospital department and an online gaming community. I am looking for my first role in a development team where I can contribute from day one and keep growing.</p>
+
+<h2>EDUCATION</h2>
+<div class="jh"><div class="jt">BSc in Computer Engineering · <span>Universitat Politècnica de València (Alcoi Campus)</span></div><div class="date">2026</div></div>
+<div class="small">Major in Information Technology · Final degree project: 9/10</div>
+
+<h2>FEATURED PROJECTS</h2>
+<div class="job">
+  <div class="jh"><div class="jt">Noir · <span>Restaurant management software (SaaS)</span></div><div class="date">2026 – Present</div></div>
+  <div class="ctx">Personal project · Next.js 16, TypeScript, PostgreSQL, Prisma, NextAuth, Pusher, Playwright, Sentry, Vercel · Public demo</div>
+  <ul>
+    <li><b>Multi-tenant</b> web platform: point of sale, <b>real-time</b> kitchen display, waiter app, online bookings, multilingual QR menu, recipe-based inventory, cash register reconciliation, staff time tracking and reports.</li>
+    <li>Invoicing compliant with Spanish regulations (sequential receipts and invoices, VAT breakdown, corrective invoices); role-based permissions enforced on every request and a full audit log.</li>
+    <li>Production-grade quality: <b>120+ end-to-end tests</b> with Playwright, continuous integration with GitHub Actions and error monitoring; AI assistant that queries data and prepares actions for the user to confirm.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="jh"><div class="jt">Restaurant website &amp; POS · <span>Final degree project</span></div><div class="date">2025 – 2026</div></div>
+  <div class="ctx">In real use by the restaurant · React, Vite, Tailwind, Node.js, Express, PostgreSQL, Prisma, Socket.io, JWT · Vercel, Supabase</div>
+  <ul>
+    <li>Designed and built single-handedly: public website on a custom domain, customer area, admin panel and a <b>point of sale</b> the restaurant uses every day.</li>
+    <li>REST API with 14 modules (orders, bookings, menu, daily specials, reviews…), <b>real-time orders</b> with Socket.io, emails and scheduled jobs; security with roles, rate limiting and input validation.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="jh"><div class="jt">Patient management · <span>Hospital Nephrology department</span></div><div class="date">2025 – Present</div></div>
+  <div class="ctx">In real use by clinical staff · React, Node.js, Express, MySQL, JWT, jsPDF, GitHub Actions (first version: Electron + Turso)</div>
+  <ul>
+    <li>Custom application that <b>replaces paper records</b>: patients, vascular access, complications, history, scheduling and PDF reports. Migrated from desktop to web so it can be used from any computer.</li>
+  </ul>
+</div>
+
+<h2>OTHER PROJECTS</h2>
+<div class="mini"><div class="jh"><div><b>Tactical planner</b> · tool for an online strategy game, used by ~25 players: engine that assigns and synchronises hundreds of actions, plus a live interactive map. <i>Python, FastAPI, MongoDB, React, Docker · public demo</i></div><div class="date">2026 – Present</div></div></div>
+<div class="mini"><div class="jh"><div><b>Pétalo &amp; Memorix</b> · two Windows desktop applications published under the Lottus Company brand, with installer, licensing and payments, and automatic updates. <i>Electron, Node.js, SQLite, Lemon Squeezy</i></div><div class="date">2023 – Present</div></div></div>
+<div class="mini"><div class="jh"><div><b>Academic projects</b> · Telegram bot for classroom booking and a holiday rental platform built with microservices. <i>Python, SQL, TypeScript, Express, MongoDB, MySQL</i></div><div class="date">2020 – 2024</div></div></div>
+
+<h2>TECHNICAL SKILLS</h2>
+<table>
+  <tr><td>Languages</td><td>JavaScript, TypeScript, Python, SQL, Java, C#, HTML, CSS</td></tr>
+  <tr><td>Frontend</td><td>React, Next.js, Vite, Tailwind CSS, React Router</td></tr>
+  <tr><td>Backend</td><td>Node.js, Express, Next.js (API), FastAPI, REST APIs, WebSockets (Socket.io, Pusher), JWT, NextAuth</td></tr>
+  <tr><td>Databases</td><td>PostgreSQL, MySQL, SQLite, MongoDB · Prisma ORM</td></tr>
+  <tr><td>Quality &amp; DevOps</td><td>Git, GitHub Actions, Playwright, Vitest, Docker, Vercel, Render, Supabase, Sentry</td></tr>
+  <tr><td>Other</td><td>Electron (installers, auto-update, licensing), AI API integration, Linux, Scrum</td></tr>
+</table>
+
+<div class="two">
+  <div>
+    <h2>LANGUAGES</h2>
+    <div class="small">Spanish and Valencian: <b>native</b><br>English: <b>B2 (certified)</b></div>
+  </div>
+  <div>
+    <h2>OTHER EXPERIENCE</h2>
+    <div class="small"><b>2018 – 2026 ·</b> Hospitality, public administration, construction and service stations, alongside my studies: customer service and working under pressure.</div>
+  </div>
+</div>
+</div>
+</body>
+</html>
