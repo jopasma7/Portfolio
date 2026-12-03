@@ -504,6 +504,21 @@
       /* Botón ☰ del móvil: con fondo para que no se mezcle con el texto al desplazar */
       #hamburger-menu { background: rgba(10,25,47,.85) !important; width:44px; height:44px; border-radius:12px; backdrop-filter: blur(8px); top:12px !important; left:12px !important; color:#64ffda !important; }
       body:not(.dark) #hamburger-menu { background: rgba(255,255,255,.9) !important; color:#003380 !important; box-shadow:0 2px 10px rgba(0,0,0,.12); }
+      .pf-shots a { position:relative; cursor:zoom-in; }
+      .pf-shots a.pf-more { display:none; }
+      .pf-count { position:absolute; right:.5rem; bottom:.5rem; line-height:1; font-size:.85rem; font-weight:700; color:#fff; background:rgba(10,25,47,.8); backdrop-filter:blur(6px); padding:.35rem .6rem; border-radius:99px; }
+      /* Visor de imágenes */
+      .lb { position:fixed; inset:0; z-index:5000; display:flex; align-items:center; justify-content:center; background:rgba(5,10,20,.0); backdrop-filter:blur(0); transition:background .3s, backdrop-filter .3s; }
+      .lb.on { background:rgba(5,10,20,.92); backdrop-filter:blur(8px); }
+      .lb figure { margin:0; max-width:92vw; max-height:86vh; display:flex; flex-direction:column; align-items:center; gap:.8rem; transform:scale(.85); opacity:0; transition:transform .35s cubic-bezier(.2,.8,.2,1), opacity .3s; }
+      .lb.on figure { transform:none; opacity:1; }
+      .lb img { max-width:92vw; max-height:78vh; border-radius:.75rem; box-shadow:0 30px 80px rgba(0,0,0,.6); user-select:none; transition:opacity .2s; }
+      .lb figcaption { color:#ccd6f6; font-size:.95rem; text-align:center; max-width:760px; }
+      .lb .n { color:#64ffda; font-family:monospace; margin-right:.5rem; }
+      .lb button { position:absolute; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.15); color:#fff; width:48px; height:48px; border-radius:50%; font-size:1.3rem; cursor:pointer; display:grid; place-items:center; transition:background .2s; }
+      .lb button:hover { background:rgba(100,255,218,.2); }
+      .lb .prev { left:2vw; top:50%; transform:translateY(-50%); } .lb .next { right:2vw; top:50%; transform:translateY(-50%); } .lb .x { right:2vw; top:2vh; }
+      @media (max-width:600px){ .lb .prev,.lb .next{ top:auto; bottom:3vh; transform:none; } }
     </style>
 
     <section id="inicio" class="section pt-16 pb-10 min-h-[60vh] flex flex-col gap-4">
@@ -535,9 +550,16 @@
           <li>Calidad de producción: <strong>más de 120 pruebas end-to-end</strong> con Playwright, integración continua y monitorización de errores; asistente de IA que consulta datos y prepara acciones que el usuario confirma.</li>
         </ul>
         <div class="pf-shots">
-          <a href="assets/img/proyectos/noir-tpv.jpg" target="_blank" rel="noopener"><img src="assets/img/proyectos/noir-tpv.jpg" alt="TPV de Noir en el navegador y app del camarero en el móvil" loading="lazy" width="1600" height="1000"></a>
-          <a href="assets/img/proyectos/noir-inicio.jpg" target="_blank" rel="noopener"><img src="assets/img/proyectos/noir-inicio.jpg" alt="Panel de inicio con ventas en directo, plano de sala y avisos de la IA" loading="lazy" width="1600" height="1000"></a>
-          <a href="assets/img/proyectos/noir-moviles.jpg" target="_blank" rel="noopener"><img src="assets/img/proyectos/noir-moviles.jpg" alt="Carta QR, reserva online y app del camarero en tres móviles" loading="lazy" width="1600" height="1000"></a>
+          <a href="assets/img/proyectos/noir-01.jpg" data-caption="Panel de inicio: ventas del día, pedidos en directo, plano de sala y avisos de la IA"><img src="assets/img/proyectos/noir-01.jpg" alt="Panel de inicio: ventas del día, pedidos en directo, plano de sala y avisos de la IA" loading="lazy" width="1600" height="1000"></a>
+          <a href="assets/img/proyectos/noir-02.jpg" data-caption="TPV en el navegador y app del camarero en el móvil"><img src="assets/img/proyectos/noir-02.jpg" alt="TPV en el navegador y app del camarero en el móvil" loading="lazy" width="1600" height="1000"></a>
+          <a href="assets/img/proyectos/noir-03.jpg" data-caption="Lo que ve el cliente: carta QR, reserva online y app del camarero"><img src="assets/img/proyectos/noir-03.jpg" alt="Lo que ve el cliente: carta QR, reserva online y app del camarero" loading="lazy" width="1600" height="1000"><span class="pf-count">+7</span></a>
+          <a class="pf-more" href="assets/img/proyectos/noir-04.jpg" data-caption="Analytics: ventas por día, productos estrella, ventas por camarero y formas de pago"><img src="assets/img/proyectos/noir-04.jpg" alt="Analytics: ventas por día, productos estrella, ventas por camarero y formas de pago" loading="lazy" width="1600" height="1000"></a>
+          <a class="pf-more" href="assets/img/proyectos/noir-05.jpg" data-caption="Pantalla de cocina con las comandas en tiempo real por puesto"><img src="assets/img/proyectos/noir-05.jpg" alt="Pantalla de cocina con las comandas en tiempo real por puesto" loading="lazy" width="1600" height="1000"></a>
+          <a class="pf-more" href="assets/img/proyectos/noir-06.jpg" data-caption="Reservas en línea de tiempo por mesa y reserva online desde el móvil"><img src="assets/img/proyectos/noir-06.jpg" alt="Reservas en línea de tiempo por mesa y reserva online desde el móvil" loading="lazy" width="1600" height="1000"></a>
+          <a class="pf-more" href="assets/img/proyectos/noir-07.jpg" data-caption="Editor de la carta con fotos, alérgenos y escandallos, y la carta QR pública"><img src="assets/img/proyectos/noir-07.jpg" alt="Editor de la carta con fotos, alérgenos y escandallos, y la carta QR pública" loading="lazy" width="1600" height="1000"></a>
+          <a class="pf-more" href="assets/img/proyectos/noir-08.jpg" data-caption="Noir AI: asistente que consulta datos y prepara acciones para confirmar"><img src="assets/img/proyectos/noir-08.jpg" alt="Noir AI: asistente que consulta datos y prepara acciones para confirmar" loading="lazy" width="1600" height="1000"></a>
+          <a class="pf-more" href="assets/img/proyectos/noir-09.jpg" data-caption="Empleados: cuadrante de turnos y registro de jornada"><img src="assets/img/proyectos/noir-09.jpg" alt="Empleados: cuadrante de turnos y registro de jornada" loading="lazy" width="1600" height="1000"></a>
+          <a class="pf-more" href="assets/img/proyectos/noir-10.jpg" data-caption="Caja con arqueo e informes fiscales"><img src="assets/img/proyectos/noir-10.jpg" alt="Caja con arqueo e informes fiscales" loading="lazy" width="1600" height="1000"></a>
         </div>
         <div class="pf-chips"><span class="pf-chip">Next.js</span><span class="pf-chip">TypeScript</span><span class="pf-chip">React</span><span class="pf-chip">Tailwind</span><span class="pf-chip">PostgreSQL</span><span class="pf-chip">Prisma</span><span class="pf-chip">NextAuth</span><span class="pf-chip">Pusher</span><span class="pf-chip">Playwright</span><span class="pf-chip">Sentry</span><span class="pf-chip">Vercel</span></div>
         <div class="pf-links" style="align-items:center;"><a class="pf-btn-demo" href="https://noir-coral.vercel.app/probar-demo" target="_blank" rel="noopener"><i class="fas fa-play"></i> <span data-i18n="f5Demo">Probar la demo</span></a><span class="pf-note"><i class="fas fa-lock"></i> <span data-i18n="f4Private">Código privado · disponible bajo petición</span></span></div>
@@ -589,9 +611,9 @@
           <li>Backend FastAPI + MongoDB (23 módulos de API), JWT con roles y accesos temporales por jugador, avisos por WhatsApp y despliegue con Docker. ≈28.000 líneas, 300+ commits.</li>
         </ul>
         <div class="pf-shots">
-          <a href="assets/img/proyectos/planificador-inicio.jpg" target="_blank" rel="noopener"><img src="assets/img/proyectos/planificador-inicio.jpg" alt="Centro de mando del planificador con ofensivas, objetivos y mapa táctico" loading="lazy" width="1200" height="737"></a>
-          <a href="assets/img/proyectos/planificador-asistente.jpg" target="_blank" rel="noopener"><img src="assets/img/proyectos/planificador-asistente.jpg" alt="Asistente de creación de plan de ataque en 8 pasos" loading="lazy" width="1200" height="737"></a>
-          <a href="assets/img/proyectos/planificador-mapa.jpg" target="_blank" rel="noopener"><img src="assets/img/proyectos/planificador-mapa.jpg" alt="Mapa del mundo con más de 10.000 pueblos" loading="lazy" width="1200" height="737"></a>
+          <a data-caption="" href="assets/img/proyectos/planificador-inicio.jpg" ><img src="assets/img/proyectos/planificador-inicio.jpg" alt="Centro de mando del planificador con ofensivas, objetivos y mapa táctico" loading="lazy" width="1200" height="737"></a>
+          <a data-caption="" href="assets/img/proyectos/planificador-asistente.jpg" ><img src="assets/img/proyectos/planificador-asistente.jpg" alt="Asistente de creación de plan de ataque en 8 pasos" loading="lazy" width="1200" height="737"></a>
+          <a data-caption="" href="assets/img/proyectos/planificador-mapa.jpg" ><img src="assets/img/proyectos/planificador-mapa.jpg" alt="Mapa del mundo con más de 10.000 pueblos" loading="lazy" width="1200" height="737"></a>
         </div>
         <div class="pf-chips"><span class="pf-chip">React</span><span class="pf-chip">JavaScript</span><span class="pf-chip">Python</span><span class="pf-chip">FastAPI</span><span class="pf-chip">MongoDB</span><span class="pf-chip">JWT</span><span class="pf-chip">Canvas</span><span class="pf-chip">Docker</span><span class="pf-chip">Render</span></div>
         <div class="pf-links" style="align-items:center;"><a class="pf-btn-demo" href="planificador-demo/" target="_blank" rel="noopener"><i class="fas fa-play"></i> <span data-i18n="f4Demo">Probar la demo</span></a><span class="pf-note"><i class="fas fa-lock"></i> <span data-i18n="f4Private">Código privado · disponible bajo petición</span></span></div>
