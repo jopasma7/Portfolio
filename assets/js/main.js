@@ -508,7 +508,7 @@ if (contactForm) {
     img.onload = () => { img.style.opacity = 1; };
     img.src = a.getAttribute('href');
     img.alt = a.querySelector('img').alt;
-    const text = a.dataset.caption || a.querySelector('img').alt;
+    const text = (currentLang === 'en' && a.dataset.captionEn) || a.dataset.caption || a.querySelector('img').alt;
     cap.innerHTML = '<span class="n">' + (idx + 1) + ' / ' + items.length + '</span>' + text;
     const multi = items.length > 1;
     box.querySelector('.prev').style.display = multi ? '' : 'none';
