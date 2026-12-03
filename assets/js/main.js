@@ -10,15 +10,21 @@ const translations = {
     cvFile: "assets/cv/CV_Alejandro_Pastor_ES.pdf",
     heroBadge: "Disponible · 100% remoto · Incorporación inmediata",
     heroHello: "¡Hola! Soy",
-    heroRole: "Desarrollador Full-Stack · React · Node.js · PostgreSQL",
-    heroIntro: `Ingeniero Informático (UPV, TFG calificado con 9/10) que desarrolla software <strong>desde 2020</strong>. Construyo aplicaciones completas de principio a fin: frontend en React, APIs REST con Node.js/Express y bases de datos SQL y NoSQL, <strong>desplegadas en producción y usadas a diario por usuarios reales</strong>.<br><br>
+    heroRole: "Desarrollador Full-Stack · React · Next.js · Node.js · TypeScript",
+    heroIntro: `Ingeniero Informático por la UPV que desarrolla software <strong>desde 2020</strong>. Construyo aplicaciones completas de principio a fin: frontend en React y Next.js, APIs REST con Node.js/Express y bases de datos SQL y NoSQL, <strong>desplegadas en producción y usadas a diario por usuarios reales</strong>.<br><br>
         Me siento cómodo en todo el ciclo: análisis, diseño de base de datos, backend, frontend, despliegue y mantenimiento. Trabajo de forma autónoma y aprendo rápido lo que el equipo necesite.`,
     ctaCv: "Descargar CV",
     ctaContact: "Contactar",
     expTitle: "Experiencia y Proyectos",
-    expDesc: "Aplicaciones reales, en producción y en uso diario. Todas diseñadas, desarrolladas y desplegadas por mí de principio a fin.",
+    expDesc: "Aplicaciones reales, varias de ellas en uso diario. Todas diseñadas, desarrolladas y desplegadas por mí de principio a fin.",
+    f5Title: "Noir · Software de gestión para hostelería (SaaS)",
+    f5Tag: "Proyecto personal · Demo pública",
+    f5List: `<li>Plataforma web <strong>multi-negocio</strong> para bares y restaurantes: TPV, pantalla de cocina <strong>en tiempo real</strong>, app para camareros, reservas online, carta QR en varios idiomas, inventario con escandallos, caja, fichaje del equipo e informes.</li>
+          <li>Facturación según la normativa española (tickets y facturas correlativos, desglose de IVA, rectificativas); permisos por rol comprobados en cada petición y registro de actividad.</li>
+          <li>Calidad de producción: <strong>más de 120 pruebas end-to-end</strong> con Playwright, integración continua y monitorización de errores; asistente de IA que consulta datos y prepara acciones que el usuario confirma.</li>`,
+    f5Demo: "Probar la demo",
     f1Title: "Plataforma web y TPV para restaurante",
-    f1Tag: "En uso real · TFG calificado con 9/10",
+    f1Tag: "En uso real · Trabajo Fin de Grado",
     f1List: `<li>Plataforma completa (≈12.000 líneas): web pública con dominio propio, área de clientes, panel de administración y <strong>TPV</strong>.</li>
           <li>API REST con 14 módulos (pedidos, reservas, tickets, carta, menú del día, usuarios, reseñas…) y ~20 entidades en PostgreSQL con Prisma.</li>
           <li><strong>Pedidos y notificaciones en tiempo real</strong> con Socket.io, emails transaccionales, tareas programadas e imágenes en Cloudinary.</li>
@@ -93,15 +99,21 @@ const translations = {
     cvFile: "assets/cv/CV_Alejandro_Pastor_EN.pdf",
     heroBadge: "Available · Fully remote · Immediate start",
     heroHello: "Hi! I'm",
-    heroRole: "Full-Stack Developer · React · Node.js · PostgreSQL",
-    heroIntro: `Computer Engineer (Universitat Politècnica de València, final project graded 9/10) building software <strong>since 2020</strong>. I deliver complete applications end to end: React frontends, REST APIs with Node.js/Express and SQL/NoSQL databases, <strong>deployed to production and used daily by real users</strong>.<br><br>
+    heroRole: "Full-Stack Developer · React · Next.js · Node.js · TypeScript",
+    heroIntro: `Computer Engineer from the Universitat Politècnica de València, building software <strong>since 2020</strong>. I deliver complete applications end to end: React and Next.js frontends, REST APIs with Node.js/Express and SQL/NoSQL databases, <strong>deployed to production and used daily by real users</strong>.<br><br>
         I'm comfortable across the whole lifecycle: analysis, database design, backend, frontend, deployment and maintenance. I work autonomously and quickly learn whatever the team needs.`,
     ctaCv: "Download CV",
     ctaContact: "Contact me",
     expTitle: "Experience & Projects",
-    expDesc: "Real applications, in production and in daily use. All designed, built and deployed by me end to end.",
+    expDesc: "Real applications, several of them in daily use. All designed, built and deployed by me end to end.",
+    f5Title: "Noir · Restaurant management software (SaaS)",
+    f5Tag: "Personal project · Public demo",
+    f5List: `<li><strong>Multi-tenant</strong> web platform for bars and restaurants: point of sale, <strong>real-time</strong> kitchen display, waiter app, online bookings, multilingual QR menu, recipe-based inventory, cash register, staff time tracking and reports.</li>
+          <li>Invoicing compliant with Spanish regulations (sequential receipts and invoices, VAT breakdown, corrective invoices); role-based permissions enforced on every request and a full audit log.</li>
+          <li>Production-grade quality: <strong>120+ end-to-end tests</strong> with Playwright, continuous integration and error monitoring; AI assistant that queries data and prepares actions for the user to confirm.</li>`,
+    f5Demo: "Try the demo",
     f1Title: "Restaurant web platform & POS",
-    f1Tag: "In real use · Final degree project graded 9/10",
+    f1Tag: "In real use · Final degree project",
     f1List: `<li>Complete platform (~12,000 lines): public website on a custom domain, customer area, admin panel and <strong>point of sale (POS)</strong>.</li>
           <li>REST API with 14 modules (orders, bookings, tickets, menus, daily menu, users, reviews…) and ~20 PostgreSQL entities with Prisma.</li>
           <li><strong>Real-time orders and notifications</strong> with Socket.io, transactional email, scheduled jobs and Cloudinary image uploads.</li>

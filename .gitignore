@@ -30,3 +30,6 @@ yarn-error.log*
 # Lock files (optional, keep if you want reproducible builds)
 # package-lock.json
 # yarn.lock
+
+# Carta de presentación (privada, no se publica)
+carta-presentacion/
