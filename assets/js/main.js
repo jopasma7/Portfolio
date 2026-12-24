@@ -8,15 +8,15 @@ const translations = {
     navFormacion: "Formación",
     navContacto: "Contacto",
     cvFile: "assets/cv/CV_Alejandro_Pastor_ES.pdf",
-    heroBadge: "Disponible · 100% remoto · Incorporación inmediata",
+    heroBadge: "Disponible · Valencia, Alicante o remoto",
     heroHello: "¡Hola! Soy",
     heroRole: "Desarrollador Full-Stack · React · Next.js · Node.js · TypeScript",
-    heroIntro: `Ingeniero Informático por la UPV que desarrolla software <strong>desde 2020</strong>. Construyo aplicaciones completas de principio a fin: frontend en React y Next.js, APIs REST con Node.js/Express y bases de datos SQL y NoSQL, <strong>desplegadas en producción y usadas a diario por usuarios reales</strong>.<br><br>
+    heroIntro: `Ingeniero Informático por la UPV que desarrolla software <strong>desde 2020</strong>. Construyo aplicaciones completas de principio a fin: frontend en React y Next.js, APIs REST con Node.js/Express y bases de datos SQL y NoSQL, <strong>probadas y desplegadas en producción</strong>.<br><br>
         Me siento cómodo en todo el ciclo: análisis, diseño de base de datos, backend, frontend, despliegue y mantenimiento. Trabajo de forma autónoma y aprendo rápido lo que el equipo necesite.`,
     ctaCv: "Descargar CV",
     ctaContact: "Contactar",
     expTitle: "Experiencia y Proyectos",
-    expDesc: "Aplicaciones reales, varias de ellas en uso diario. Todas diseñadas, desarrolladas y desplegadas por mí de principio a fin.",
+    expDesc: "Aplicaciones completas, varias con demo pública. Todas diseñadas, desarrolladas y desplegadas por mí de principio a fin.",
     f5Title: "Noir · Software de gestión para hostelería (SaaS)",
     f5Tag: "Proyecto personal · Demo pública",
     f5List: `<li>Plataforma web <strong>multi-negocio</strong> para bares y restaurantes: TPV, pantalla de cocina <strong>en tiempo real</strong>, app para camareros, reservas online, carta QR en varios idiomas, inventario con escandallos, caja, fichaje del equipo e informes.</li>
@@ -24,15 +24,15 @@ const translations = {
           <li>Calidad de producción: <strong>más de 120 pruebas end-to-end</strong> con Playwright, integración continua y monitorización de errores; asistente de IA que consulta datos y prepara acciones que el usuario confirma.</li>`,
     f5Demo: "Probar la demo",
     f1Title: "Plataforma web y TPV para restaurante",
-    f1Tag: "En uso real · Trabajo Fin de Grado",
+    f1Tag: "En producción · Trabajo Fin de Grado",
     f1List: `<li>Plataforma completa (≈12.000 líneas): web pública con dominio propio, área de clientes, panel de administración y <strong>TPV</strong>.</li>
           <li>API REST con 14 módulos (pedidos, reservas, tickets, carta, menú del día, usuarios, reseñas…) y ~20 entidades en PostgreSQL con Prisma.</li>
           <li><strong>Pedidos y notificaciones en tiempo real</strong> con Socket.io, emails transaccionales, tareas programadas e imágenes en Cloudinary.</li>
           <li>Seguridad: JWT con roles, bcrypt, Helmet, rate limiting, validación de entradas y protección XSS.</li>`,
     f1Link: "Ver web en producción ↗",
-    f2Title: "Gestión de pacientes para un servicio de Nefrología",
-    f2Tag: "En uso real por personal sanitario",
-    f2List: `<li>Aplicación a medida (≈9.000 líneas) que sustituye el registro en papel: pacientes, accesos vasculares, complicaciones, historial, agenda de citas y profesionales.</li>
+    f2Title: "Aplicación de gestión para Nefrología",
+    f2Tag: "Desarrollo a medida · Aplicación privada",
+    f2List: `<li>Aplicación a medida (≈9.000 líneas): pacientes, accesos vasculares, complicaciones, historial, agenda de citas y profesionales.</li>
           <li>API REST con autenticación JWT, estadísticas e informes PDF exportables; versionado automatizado con GitHub Actions.</li>
           <li>Migración de la primera versión de escritorio (Electron + sincronización local/nube con Turso) a una aplicación web accesible desde cualquier dispositivo.</li>`,
     f4Title: "Planificador táctico de ofensivas",
@@ -73,14 +73,13 @@ const translations = {
     eduTitle: "Formación",
     degreeTitle: "Grado en Ingeniería Informática",
     degreeDate: "Finalizado en 2026 · TFG: 9/10",
-    degreeDesc: "Universidad Politécnica de Valencia — Campus de Alcoy.<br>Especialidad en Tecnologías de la Información. TFG: plataforma web y TPV full-stack para restaurante, hoy en uso real.",
+    degreeDesc: "Universidad Politécnica de Valencia — Campus de Alcoy.<br>Especialidad en Tecnologías de la Información. TFG: plataforma web y TPV full-stack para restaurante, desplegada en producción.",
     langTitle: "Idiomas",
     langList: `<li><strong>Español:</strong> nativo</li>
             <li><strong>Valenciano:</strong> nativo</li>
             <li><strong>Inglés:</strong> B2 (certificado)</li>`,
     availTitle: "Disponibilidad",
-    availList: `<li>Incorporación inmediata</li>
-            <li>Trabajo 100% remoto</li>
+    availList: `<li>Valencia, Alicante o remoto</li>
             <li>Horario flexible para Europa y América</li>`,
     contactTitle: "Contacto",
     contactDesc: "¿Buscas un desarrollador para tu equipo? Escríbeme y te respondo en menos de 24 horas.",
@@ -97,15 +96,15 @@ const translations = {
     navFormacion: "Education",
     navContacto: "Contact",
     cvFile: "assets/cv/CV_Alejandro_Pastor_EN.pdf",
-    heroBadge: "Available · Fully remote · Immediate start",
+    heroBadge: "Available · Valencia, Alicante (Spain) or remote",
     heroHello: "Hi! I'm",
     heroRole: "Full-Stack Developer · React · Next.js · Node.js · TypeScript",
-    heroIntro: `Computer Engineer from the Universitat Politècnica de València, building software <strong>since 2020</strong>. I deliver complete applications end to end: React and Next.js frontends, REST APIs with Node.js/Express and SQL/NoSQL databases, <strong>deployed to production and used daily by real users</strong>.<br><br>
+    heroIntro: `Computer Engineer from the Universitat Politècnica de València, building software <strong>since 2020</strong>. I deliver complete applications end to end: React and Next.js frontends, REST APIs with Node.js/Express and SQL/NoSQL databases, <strong>tested and deployed to production</strong>.<br><br>
         I'm comfortable across the whole lifecycle: analysis, database design, backend, frontend, deployment and maintenance. I work autonomously and quickly learn whatever the team needs.`,
     ctaCv: "Download CV",
     ctaContact: "Contact me",
     expTitle: "Experience & Projects",
-    expDesc: "Real applications, several of them in daily use. All designed, built and deployed by me end to end.",
+    expDesc: "Complete applications, several with a public demo. All designed, built and deployed by me end to end.",
     f5Title: "Noir · Restaurant management software (SaaS)",
     f5Tag: "Personal project · Public demo",
     f5List: `<li><strong>Multi-tenant</strong> web platform for bars and restaurants: point of sale, <strong>real-time</strong> kitchen display, waiter app, online bookings, multilingual QR menu, recipe-based inventory, cash register, staff time tracking and reports.</li>
@@ -113,15 +112,15 @@ const translations = {
           <li>Production-grade quality: <strong>120+ end-to-end tests</strong> with Playwright, continuous integration and error monitoring; AI assistant that queries data and prepares actions for the user to confirm.</li>`,
     f5Demo: "Try the demo",
     f1Title: "Restaurant web platform & POS",
-    f1Tag: "In real use · Final degree project",
+    f1Tag: "In production · Final degree project",
     f1List: `<li>Complete platform (~12,000 lines): public website on a custom domain, customer area, admin panel and <strong>point of sale (POS)</strong>.</li>
           <li>REST API with 14 modules (orders, bookings, tickets, menus, daily menu, users, reviews…) and ~20 PostgreSQL entities with Prisma.</li>
           <li><strong>Real-time orders and notifications</strong> with Socket.io, transactional email, scheduled jobs and Cloudinary image uploads.</li>
           <li>Security: role-based JWT, bcrypt, Helmet, rate limiting, input validation and XSS protection.</li>`,
     f1Link: "See it live ↗",
-    f2Title: "Patient management for a hospital Nephrology unit",
-    f2Tag: "In real use by healthcare staff",
-    f2List: `<li>Custom application (~9,000 lines) replacing paper records: patients, vascular accesses, complications, history, appointments and staff.</li>
+    f2Title: "Management application for Nephrology",
+    f2Tag: "Custom development · Private application",
+    f2List: `<li>Custom application (~9,000 lines): patients, vascular accesses, complications, history, appointments and staff.</li>
           <li>REST API with JWT authentication, statistics and exportable PDF reports; automated versioning with GitHub Actions.</li>
           <li>Migrated the first desktop version (Electron + local/cloud sync with Turso) to a web app accessible from any device.</li>`,
     f4Title: "Tactical attack planner",
@@ -162,14 +161,13 @@ const translations = {
     eduTitle: "Education",
     degreeTitle: "BSc in Computer Engineering",
     degreeDate: "Completed 2026 · Final project: 9/10",
-    degreeDesc: "Universitat Politècnica de València — Alcoy Campus.<br>Major in Information Technology. Final project: full-stack restaurant web platform and POS, now in real use.",
+    degreeDesc: "Universitat Politècnica de València — Alcoy Campus.<br>Major in Information Technology. Final project: full-stack restaurant web platform and POS, deployed to production.",
     langTitle: "Languages",
     langList: `<li><strong>Spanish:</strong> native</li>
             <li><strong>Valencian:</strong> native</li>
             <li><strong>English:</strong> B2 (certified)</li>`,
     availTitle: "Availability",
-    availList: `<li>Immediate start</li>
-            <li>Fully remote work</li>
+    availList: `<li>Valencia, Alicante (Spain) or remote</li>
             <li>Flexible hours for Europe and the Americas</li>`,
     contactTitle: "Contact",
     contactDesc: "Looking for a developer for your team? Write to me and I'll reply within 24 hours.",
